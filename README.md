@@ -14,6 +14,7 @@
 | [0073-set-matrix-zeroes](https://github.com/JuliaNed26/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/JuliaNed26/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/JuliaNed26/Leetcode/tree/master/0130-surrounded-regions) |
+| [0162-find-peak-element](https://github.com/JuliaNed26/Leetcode/tree/master/0162-find-peak-element) |
 | [0200-number-of-islands](https://github.com/JuliaNed26/Leetcode/tree/master/0200-number-of-islands) |
 | [0268-missing-number](https://github.com/JuliaNed26/Leetcode/tree/master/0268-missing-number) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/JuliaNed26/Leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -120,6 +121,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/JuliaNed26/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0162-find-peak-element](https://github.com/JuliaNed26/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/JuliaNed26/Leetcode/tree/master/0268-missing-number) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/JuliaNed26/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0704-binary-search](https://github.com/JuliaNed26/Leetcode/tree/master/0704-binary-search) |
