@@ -173,6 +173,7 @@
 | [0097-interleaving-string](https://github.com/JuliaNed26/Leetcode/tree/master/0097-interleaving-string) |
 | [0127-word-ladder](https://github.com/JuliaNed26/Leetcode/tree/master/0127-word-ladder) |
 | [0332-reconstruct-itinerary](https://github.com/JuliaNed26/Leetcode/tree/master/0332-reconstruct-itinerary) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/JuliaNed26/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0753-cracking-the-safe](https://github.com/JuliaNed26/Leetcode/tree/master/0753-cracking-the-safe) |
 | [1143-longest-common-subsequence](https://github.com/JuliaNed26/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Sorting
@@ -198,6 +199,7 @@
 | [0073-set-matrix-zeroes](https://github.com/JuliaNed26/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0127-word-ladder](https://github.com/JuliaNed26/Leetcode/tree/master/0127-word-ladder) |
 | [0268-missing-number](https://github.com/JuliaNed26/Leetcode/tree/master/0268-missing-number) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/JuliaNed26/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
@@ -248,6 +250,7 @@
 | [0053-maximum-subarray](https://github.com/JuliaNed26/Leetcode/tree/master/0053-maximum-subarray) |
 | [0190-reverse-bits](https://github.com/JuliaNed26/Leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/JuliaNed26/Leetcode/tree/master/0191-number-of-1-bits) |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/JuliaNed26/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -266,4 +269,8 @@
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/JuliaNed26/Leetcode/tree/master/0086-partition-list) |
+## Sliding Window
+|  |
+| ------- |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/JuliaNed26/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 <!---LeetCode Topics End-->
