@@ -1,18 +1,28 @@
 public class Solution {
     public int FindPeakElement(int[] nums) {
-        var stack  = new Stack<int>();
-        for(int i = 0; i < nums.Length; i++)
+        return BinSearch(0, nums.Length - 1, nums);
+    }
+
+    public int BinSearch(int start, int end, int[] nums)
+    {
+        if(start == end)
         {
-            if(stack.Count == 0 || stack.Peek() <= nums[i])
-            {
-                stack.Push(nums[i]);
-            }
-            else
-            {
-                return i - 1;
-            }
+            return start;
         }
 
-        return nums.Length - 1;
+        var med = start + (end - start) / 2;
+        if((med == start && nums[med + 1] < nums[med]) 
+            || (med == end && nums[med - 1] < nums[med]) 
+            || (med != start && med != end && nums[med - 1] < nums[med] && nums[med + 1] < nums[med]))
+        {
+            return med;
+        }
+        
+        if(nums[med] < nums[med + 1])
+        {
+            return BinSearch(med + 1, end, nums);
+        }
+
+        return BinSearch(start, med - 1, nums);
     }
 }
